@@ -16,11 +16,11 @@
 
 | Plataforma | Archivo | Descripción |
 | :--- | :--- | :--- |
-| **Windows (Instalador)** | [KrampusX_PC_Setup.exe](https://github.com/Raifre/Krampus-X/releases/download/v1.0.0/KrampusX_PC_Setup.exe) | Instalador clásico con acceso directo y desinstalador (16,5 MB). |
-| **Windows (Portable)** | [KrampusX_Pc_Portable.zip](https://github.com/Raifre/Krampus-X/releases/download/v1.0.0/KrampusX_Pc_Portable.zip) | Descomprimir y abrir `krampus_x_desktop.exe` (19,3 MB). |
-| **Android** | [KrampusX_Mobile.apk](https://github.com/Raifre/Krampus-X/releases/download/v1.0.0/KrampusX_Mobile.apk) | APK oficial para Android (174,1 MB). |
+| Windows (Instalador) | [KrampusX_PC_Setup.exe](https://github.com/Raifre/Krampus-X/releases/download/v1.0.0/KrampusX_PC_Setup.exe) | Instalador clásico con acceso directo y desinstalador (16,5 MB). |
+| Windows (Portable) | [KrampusX_Pc_Portable.zip](https://github.com/Raifre/Krampus-X/releases/download/v1.0.0/KrampusX_Pc_Portable.zip) | Descomprimir y abrir `krampus_x_desktop.exe` (19,3 MB). |
+| Android | [KrampusX_Mobile.apk](https://github.com/Raifre/Krampus-X/releases/download/v1.0.0/KrampusX_Mobile.apk) | APK oficial para Android (174,1 MB). |
 
-## Qué incluye
+Qué incluye
 
 - Reproductor completo:** biblioteca organizada, playlists, favoritos, temporizador de apagado y modo horizontal adaptativo en Android.
 - Audio y visualizadores:** ecualizador de 5 bandas, amplificador de volumen, visualizadores reactivos y ondas topográficas en vivo.
@@ -28,11 +28,11 @@
 - Descarga + integrada:** navegador interno con pantalla completa horizontal, descargas de audio/video y motor `yt-dlp` que se actualiza solo 5 segundos después de abrir la app.
 - Avisos de actualización:** tanto PC como Android comprueban automáticamente si hay una nueva versión disponible en GitHub Releases.
 
-## Notas de instalación
+Notas de instalación
 
-- Windows:** la primera vez puede aparecer el aviso azul de **Windows Defender SmartScreen** (*"Windows protegió su PC"*). Solo pulsa **Más información → Ejecutar de todas formas**.
-- Android:** habilita *Instalar apps desconocidas* para tu navegador o explorador de archivos si Android lo solicita.
+- Windows: la primera vez puede aparecer el aviso azul de **Windows Defender SmartScreen ("Windows protegió su PC"). Solo pulsa Más información → Ejecutar de todas formas.
+- Android: habilita *Instalar apps desconocidas* para tu navegador o explorador de archivos si Android lo solicita.
 
-## Contacto y reportes
+Contacto y reportes
 
-¿Encontraste un fallo o tienes una idea para la próxima versión? Escribe a **1324krampus@gmail.com** o abre un *Issue* en este repositorio.
+¿Encontraste un fallo o tienes una idea para la próxima versión? Escribe a *1324krampus@gmail.com* o abre un *Issue* en este repositorio.
